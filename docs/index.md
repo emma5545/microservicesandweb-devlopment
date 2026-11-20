@@ -1,23 +1,26 @@
-# Documentation index
+# Documentation entry point
 
-## Verification continuation
+Read [AGENTS.md](../AGENTS.md), this index, and the latest user task. For resumed work, read [handoff.md](handoff.md), verify the checkout, then load only documents relevant to the task. An archive or checkpoint does not override current policy.
 
-Read [../TESTING-HANDOFF.md](../TESTING-HANDOFF.md) for the current checkpoint and [verification-prompts.md](verification-prompts.md) to continue with Codex or another agent. User instructions are in [../HOW-TO-CODEX-VSCODE.md](../HOW-TO-CODEX-VSCODE.md). `verification/` and `scripts/` are instructor-owned; read-only source snapshots are in `course-sources/`. The current 30-file draft publication supersedes the historical empty-folder checkpoint. Current runtime checks remain unverified until local evidence is recorded.
+## Active documents
 
-Read this index first. Open only the active document needed for the task; archived records are reference-only.
+| Document | Owner | Purpose / when to read |
+|---|---|---|
+| [Starter README](../README.md) | Instructor | First install and course startup |
+| [Codemap](codemap.md) | Instructor | Select paths, ownership and checks |
+| [Toolchain](toolchain.md) | Instructor | Pinned versions, prerequisites and update policy |
+| [Testing](testing.md) | Instructor | Test-first rules, package gates and browser setup |
+| [AI skills](ai-skills.md) | Instructor | Load applicable skills and verify actual use |
+| [Handoff](handoff.md) | Instructor; task agents may update checkpoint | Resume with minimal context |
+| [Agent prompts](agent-prompts.md) | Instructor | Copyable start, resume and checkpoint prompts |
+| [API contracts](contracts/index.md) | Microservices | Accepted interfaces; Web reviews and requests changes |
+| [Microservices notes](microservices/README.md) | Microservices | Service-owned guidance |
+| [Web notes](web/README.md) | Web | Consumer and browser guidance |
+| [Change Requests](change-requests/index.md) | Instructor; task agents may record requests | Active cross-scope requests and completed record links |
+| [Archive policy](archive/README.md) | Instructor | Completed request numbering and storage |
 
-| Document | Owner | Status | When to read |
-|---|---|---|---|
-| [codemap.md](codemap.md) | Instructor | Active | Before choosing files or running checks |
-| [toolchain.md](toolchain.md) | Instructor | Active, package checks recorded 2026-10-07 | Before installing packages or changing versions |
-| [ai-skills.md](ai-skills.md) | Instructor | Active, Svelte docs/autofixer network check pending | Before AI-assisted framework work |
-| [handoff.md](handoff.md) | Instructor | Active | When resuming work or recording a blocker |
-| [contracts/](contracts/) | Microservices | Contract not yet frozen | Before connecting Web to a service |
-| [microservices/](microservices/) | Microservices | Active | For service implementation and database work |
-| [web/](web/) | Web | Active | For SvelteKit pages, state, API integration, and UX |
-| [change-requests/index.md](change-requests/index.md) | Instructor | Active | Before requesting a cross-scope or contract change |
-| [archive/README.md](archive/README.md) | Instructor | Active policy | Before archiving completed decisions or Change Requests |
+## Keep context small
 
-## Ownership
+Keep each active rule in its canonical document and link to it. Course notes contain only course-specific additions. The handoff holds one current checkpoint, with paths to detailed evidence. Load an archive record only when its decision is relevant.
 
-The course packages are separate working scopes. `microservices/` and `web/` have separate manifests and Bun lockfiles. Shared docs do not authorize either course to edit the other's source. Microservices owns current API contracts; Web records consumer feedback and requests changes through a Change Request.
+Weekly student lessons remain outside this repository in the project-level Drive `Contents/`. This starter has no lesson verification scripts or case ledger. Package checks validate code in their stated scope; they do not approve external lesson content.

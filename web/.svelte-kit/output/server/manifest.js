@@ -7,7 +7,7 @@ function __memo(fn) {
 return {
 	app_dir: "_app",
 	app_path: "_app",
-	assets: new Set(["index.html","week1/index.html","week2/index.html"]),
+	assets: new Set(["week1/index.html","week2/index.html"]),
 	mime_types: {".html":"text/html"},
 	client: {start:"_app/immutable/entry/start.DdWehB0s.js",app:"_app/immutable/entry/app.DWJsz6wT.js",imports:["_app/immutable/entry/start.DdWehB0s.js","_app/immutable/entry/payload.DSmR2FwN.js","_app/immutable/chunks/CplmcbMy.js","_app/immutable/chunks/kozHVPpg.js","_app/immutable/chunks/BTI03dsd.js","_app/immutable/chunks/BcvruoTg.js","_app/immutable/entry/app.DWJsz6wT.js"],stylesheets:[],fonts:[],uses_env_dynamic_public:false},
 	
