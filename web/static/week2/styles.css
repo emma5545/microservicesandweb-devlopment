@@ -1,0 +1,49 @@
+.interest-form {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1rem;
+  outline:none;
+}
+
+@media (max-width: 600px) {
+  .interest-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+.interest-form .field {
+  flex: 1 1 12rem;
+  min-width: 0;
+}
+
+.interest-form button {
+  min-height: 2.75rem;
+
+}
+
+
+
+
+
+
+#catalog {
+  display: grid;
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+#catalog > h2 {
+  grid-column: 1 / -1;
+}
+
+input:focus-visible,
+label:focus-visible,
+a:focus-visible,
+button:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid blue;
+  outline-offset: 2px;
+}
