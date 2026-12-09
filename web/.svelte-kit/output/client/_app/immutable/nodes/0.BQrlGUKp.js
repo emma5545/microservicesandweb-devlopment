@@ -1,1 +1,0 @@
-import{T as e,f as t,p as n,s as r}from"../chunks/BTI03dsd.js";function i(i,a){var o=n(),s=e(o);r(s,()=>a.children),t(i,o)}export{i as component};
