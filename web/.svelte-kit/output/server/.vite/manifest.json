@@ -73,13 +73,22 @@
       "_server.js"
     ],
     "css": [
-      "_app/immutable/assets/_layout.DcUFx0Xb.css"
+      "_app/immutable/assets/_layout.CKhc07qK.css"
     ]
   },
   "src/routes/+page.svelte": {
     "file": "entries/pages/_page.svelte.js",
     "name": "entries/pages/_page.svelte",
     "src": "src/routes/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_server.js"
+    ]
+  },
+  "src/routes/week5/+page.svelte": {
+    "file": "entries/pages/week5/_page.svelte.js",
+    "name": "entries/pages/week5/_page.svelte",
+    "src": "src/routes/week5/+page.svelte",
     "isEntry": true,
     "imports": [
       "_server.js"
