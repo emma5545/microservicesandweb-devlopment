@@ -1,7 +1,7 @@
 # Week 7 Auth Demo API Contract (v1)
 
 - **Status:** PROPOSED
-- **Note:** ข้อเสนอสำหรับ demo ใน Week 7 เท่านั้น ยังไม่ใช่ contract ที่ผู้สอนยอมรับหรือส่งให้ฝั่ง Web ใช้งานจริง
+- **Note:** ข้อเสนอสำหรับ demo ใน Week 7 เท่านั้น ยังไม่ใช่ contract ส่งให้ฝั่ง Web ใช้งานจริง
 
 ## Error Format
 - **`401 Unauthorized` (ยังไม่ยืนยันตัวตน / ไม่มี session หรือ session ไม่รู้จัก):**
