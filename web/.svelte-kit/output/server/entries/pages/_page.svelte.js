@@ -1,4 +1,4 @@
-import { a as escape_html, n as head } from "../../chunks/server.js";
+import { r as head, s as escape_html } from "../../chunks/server.js";
 //#region src/routes/+page.svelte
 function _page($$renderer) {
 	let itemCount = 0;
