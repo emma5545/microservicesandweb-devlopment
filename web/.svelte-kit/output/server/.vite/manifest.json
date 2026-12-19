@@ -5,6 +5,13 @@
     "src": ".svelte-kit/generated/build/env/config.js",
     "isEntry": true
   },
+  "_ResourceList.js": {
+    "file": "chunks/ResourceList.js",
+    "name": "ResourceList",
+    "imports": [
+      "_server.js"
+    ]
+  },
   "_internal.js": {
     "file": "chunks/internal.js",
     "name": "internal",
@@ -92,6 +99,26 @@
     "isEntry": true,
     "imports": [
       "_server.js"
+    ]
+  },
+  "src/routes/week6-preview/+page.svelte": {
+    "file": "entries/pages/week6-preview/_page.svelte.js",
+    "name": "entries/pages/week6-preview/_page.svelte",
+    "src": "src/routes/week6-preview/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_server.js",
+      "_ResourceList.js"
+    ]
+  },
+  "src/routes/week6/+page.svelte": {
+    "file": "entries/pages/week6/_page.svelte.js",
+    "name": "entries/pages/week6/_page.svelte",
+    "src": "src/routes/week6/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_server.js",
+      "_ResourceList.js"
     ]
   }
 }

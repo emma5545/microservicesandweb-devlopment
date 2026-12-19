@@ -1343,6 +1343,11 @@ function attributes(attrs, css_hash, classes, styles, flags = 0) {
 	}
 	return attr_str;
 }
+/** @param {any} array_like_or_iterator */
+function ensure_array_like(array_like_or_iterator) {
+	if (array_like_or_iterator) return array_like_or_iterator.length !== void 0 ? array_like_or_iterator : Array.from(array_like_or_iterator);
+	return [];
+}
 /**
 * @template V
 * @param {() => V} get_value
@@ -1370,6 +1375,6 @@ function derived(fn) {
 	};
 }
 //#endregion
-export { escape_html as a, getContext as i, head as n, render as r, derived as t };
+export { getContext as a, render as i, ensure_array_like as n, attr as o, head as r, escape_html as s, derived as t };
 
 //# sourceMappingURL=server.js.map

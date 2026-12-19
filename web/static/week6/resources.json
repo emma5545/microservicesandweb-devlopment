@@ -1,0 +1,20 @@
+[
+  {
+    "id": "res-1",
+    "code": "SKU-001",
+    "name": "USB-C Adapter",
+    "isActive": true
+  },
+  {
+    "id": "res-2",
+    "code": "SKU-002",
+    "name": "HDMI Cable",
+    "isActive": true
+  },
+  {
+    "id": "res-3",
+    "code": "SKU-003",
+    "name": "Legacy Charger",
+    "isActive": false
+  }
+]
