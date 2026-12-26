@@ -6,16 +6,21 @@ export const nodes = [
 	() => import('./nodes/2'),
 	() => import('./nodes/3'),
 	() => import('./nodes/4'),
-	() => import('./nodes/5')
+	() => import('./nodes/5'),
+	() => import('./nodes/6'),
+	() => import('./nodes/7'),
+	() => import('./nodes/8')
 ];
 
 export const server_loads = [];
 
 export const dictionary = {
-		"/": [2],
-		"/week5": [3],
-		"/week6-preview": [5],
-		"/week6": [4]
+		"/": [3],
+		"/week5": [4],
+		"/week6-preview": [6],
+		"/week6": [5],
+		"/week7": [7,[2]],
+		"/week7/account": [8,[2]]
 	};
 
 export const hooks = {

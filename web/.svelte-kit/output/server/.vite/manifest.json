@@ -120,5 +120,38 @@
       "_server.js",
       "_ResourceList.js"
     ]
+  },
+  "src/routes/week7/+layout.svelte": {
+    "file": "entries/pages/week7/_layout.svelte.js",
+    "name": "entries/pages/week7/_layout.svelte",
+    "src": "src/routes/week7/+layout.svelte",
+    "isEntry": true,
+    "imports": [
+      "_server.js"
+    ]
+  },
+  "src/routes/week7/+page.svelte": {
+    "file": "entries/pages/week7/_page.svelte.js",
+    "name": "entries/pages/week7/_page.svelte",
+    "src": "src/routes/week7/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_server.js"
+    ]
+  },
+  "src/routes/week7/+page.ts": {
+    "file": "entries/pages/week7/_page.ts.js",
+    "name": "entries/pages/week7/_page.ts",
+    "src": "src/routes/week7/+page.ts",
+    "isEntry": true
+  },
+  "src/routes/week7/account/+page.svelte": {
+    "file": "entries/pages/week7/account/_page.svelte.js",
+    "name": "entries/pages/week7/account/_page.svelte",
+    "src": "src/routes/week7/account/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_server.js"
+    ]
   }
 }

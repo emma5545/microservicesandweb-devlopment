@@ -2,5 +2,9 @@
 	"/": [],
 	"/week5": [],
 	"/week6-preview": [],
-	"/week6": []
+	"/week6": [],
+	"/week7": [
+		"src/routes/week7/+page.ts"
+	],
+	"/week7/account": []
 }
